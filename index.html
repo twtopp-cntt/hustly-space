@@ -30,12 +30,13 @@
   <b>Tải CV (PDF/DOCX) hoặc dán link LinkedIn / GitHub</b>
   <p class="sub">AI tự điền Trường học, Giới thiệu, Kỹ năng, Dự án, Cuộc thi. Bạn chỉ cần kiểm tra và xác nhận.</p>
   <div class="row">
-   <input type="file" id="cv" accept=".pdf,.doc,.docx,.txt" hidden>
+   <input type="file" id="cv" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp" hidden>
    <button class="pill" id="pick">Chọn file CV</button>
    <input id="link" placeholder="https://github.com/ten-cua-ban" aria-label="Link LinkedIn hoặc GitHub">
    <button class="pill solid" id="parse">Autofill bằng AI</button>
   </div>
   <p class="sub" id="aiState" aria-live="polite"></p>
+  <ul id="pIssues" aria-live="polite"></ul>
   <button class="pill solid" id="confirm" hidden>Xác nhận hồ sơ</button>
  </div>
  <div class="grid2" id="pf"></div>
@@ -44,7 +45,7 @@
 <!-- BTC: Post a competition -->
 <main class="view split" id="v-create">
  <div class="form" id="form">
-  <label class="drop" id="fdrop"><b>Drop a file to auto-fill</b><small>Thả file thể lệ (PDF/DOCX/ảnh). AI điền form, rồi Smart Validation kiểm tra.</small><input type="file" id="ffile" hidden></label>
+  <label class="drop" id="fdrop"><b>Drop a file to auto-fill</b><small>Thả file thể lệ (PDF/DOCX/ảnh). AI điền form, rồi Smart Validation kiểm tra.</small><input type="file" id="ffile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp" hidden></label>
   <div class="row"><button type="button" class="link" id="sBad">Điền mẫu có lỗi</button><button type="button" class="link" id="sGood">Điền mẫu hợp lệ</button></div>
 
   <h2>Basic info</h2><p class="sub">Name your competition and add your channels</p>
@@ -88,7 +89,7 @@
     <div class="meta"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><b id="pDate">Dates TBD</b><small id="pDate2">Start → End date</small></div></div>
     <div class="meta"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b id="pLoc">Location TBD</b><small id="pTeam">Team 1 (solo)</small></div></div>
    </div>
-   <div class="check"><b>Smart Validation <span class="badge">AI</span></b><ul id="issues"></ul><small>Demo: AI được mô phỏng bằng luật và từ khóa.</small></div>
+   <div class="check"><b>Smart Validation <span class="badge">AI</span></b><ul id="issues"></ul><small>Lỗi trong file do AI báo; lỗi dữ liệu do luật kiểm tra.</small></div>
   </div>
  </aside>
 </main>
